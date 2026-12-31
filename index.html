@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <script>
+    const boxes = [
+      {
+        title: "Cthulhu",
+        description: "kity",
+        path: "/kity/",
+        icon: "cat"
+      },
+    ]
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#120f0d">
+  <title>daderpgame.org</title>
+  <style>
+    @font-face {
+      font-family: Derp;
+      src: url(data:font/woff;base64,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) format("woff");
+    }
+    * {box-sizing:border-box}
+    :root {
+      color-scheme:dark;
+      --orange:#ff8c3c;
+      --paper:#ffebd2;
+      --muted:#c5ae9c;
+      --base:#120f0d;
+      --edge:#533827;
+      --surface:#1d1713;
+      --line:#39291f;
+    }
+    body {
+      margin:0 auto;
+      width:min(1110px,89%);
+      font:20px/1.3 Derp,Consolas,monospace;
+      color:var(--paper);
+      background:var(--base);
+    }
+    ::selection {color:#17100b;background:#ffab5e}
+    a {color:inherit;text-decoration:none}
+    button {
+      color:var(--muted);
+      background:var(--surface);
+      border:1px solid var(--edge);
+      font:inherit;
+      border-radius:4px;
+      cursor:pointer;
+      padding:0;
+      min-height:38px;
+      min-width:40px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      touch-action:manipulation;
+    }
+    button:hover,button[aria-pressed=true] {color:var(--orange);border-color:#bc672e;background:#382216}
+    :focus-visible {outline:2px dashed #ffba76;outline-offset:4px}
+    .row,header,footer,.brand,.controls,h2,.view {display:flex;align-items:center}
+    .row,header,footer {justify-content:space-between}
+    .brand {gap:12px;font-size:24px;text-shadow:1px 0 currentColor}
+    .controls {gap:12px}
+    header {padding:24px 0}
+    #random {background:var(--orange);color:#251408;border:1px solid #ffaf6c;box-shadow:0 3px #9e4419;padding:0 15px 2px;font-size:19px}
+    #random:hover {background:#ffac63}
+    #random:active {transform:translateY(2px);box-shadow:0 1px #9e4419}
+    svg {display:block;flex:none;fill:currentColor}
+    #sound[aria-pressed=true] .mute,#sound[aria-pressed=false] .wave {display:none}
+    .banner {
+      position:relative;
+      isolation:isolate;
+      overflow:hidden;
+      border:1px solid var(--edge);
+      background:#24150f;
+      height:clamp(230px,23vw,288px);
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      padding:0 4%;
+    }
+    canvas {position:absolute;inset:0;z-index:-1;image-rendering:pixelated;width:100%;height:100%}
+    h1 {margin:0;width:64%;line-height:1}
+    h1 svg {width:100%;height:auto;filter:drop-shadow(0 4px 0 #6c2d13) drop-shadow(0 4px 0 #1c100d)}
+    .banner p {margin:21px 0 0;font-size:clamp(18px,1.85vw,24px);text-shadow:2px 2px #180d07}
+    .cursor {display:inline-block;width:.5em;height:.72em;margin-left:.3em;background:var(--orange);vertical-align:-.08em;animation:blink 1.4s steps(1) infinite}
+    @keyframes blink {65% {opacity:0}}
+    .row {margin:33px 0 18px}
+    h2 {font-size:28px;line-height:1;gap:12px;margin:0;font-weight:400;text-shadow:1px 0 currentColor}
+    h2 svg {color:var(--orange)}
+    #count {font-size:18px;color:#bb9478;text-shadow:none;margin-left:1px}
+    .view button {min-height:34px;min-width:38px}
+    .view button:first-child {border-radius:4px 0 0 4px}
+    .view button:last-child {border-radius:0 4px 4px 0;margin-left:-1px}
+    .view button[aria-pressed=true] {z-index:1}
+    #directory {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .box {
+      position:relative;
+      min-width:0;
+      background:var(--surface);
+      padding:23px 23px 22px;
+      border:1px solid var(--edge);
+      transition:background .15s,border-color .15s,transform .15s;
+      overflow-wrap:anywhere;
+    }
+    .box::before,.box::after {
+      content:"";
+      position:absolute;
+      width:10px;height:10px;
+      color:#94603c;
+      background:linear-gradient(currentColor 0 0) 0 0/10px 2px,linear-gradient(currentColor 0 0) 0 0/2px 10px,linear-gradient(currentColor 0 0) 4px 4px/2px 2px;
+      background-repeat:no-repeat;
+    }
+    .box::before {top:-1px;left:-1px}
+    .box::after {bottom:-1px;right:-1px;transform:rotate(180deg)}
+    .sprite {color:var(--orange);width:40px;height:40px;filter:drop-shadow(0 2px #843411)}
+    .brand .sprite {width:34px;height:34px}
+    .arrow {position:absolute;right:22px;top:23px;color:#b3754a;transition:transform .15s}
+    .box h3 {font-size:28px;font-weight:400;margin:15px 0 7px;line-height:1.15;text-shadow:1px 0 currentColor}
+    .box p {margin:0;color:var(--muted);font-size:20px;line-height:1.28}
+    .box:is(:hover,:focus-visible) {background:#2b1d14;border-color:var(--orange);transform:translateY(-2px)}
+    .box:is(:hover,:focus-visible) :is(h3,.arrow),.box:hover::before,.box:hover::after {color:var(--orange)}
+    .box:is(:hover,:focus-visible) .arrow {transform:translate(3px,-3px)}
+    #directory.list {grid-template-columns:minmax(0,1fr);gap:11px}
+    .list .box {display:flex;align-items:center;gap:22px;padding:18px 60px 18px 22px}
+    .list .sprite {width:32px;height:32px}
+    .list h3 {margin:0;flex:0 0 23%;font-size:24px}
+    .list .arrow {top:calc(50% - 8px)}
+    footer {border-top:1px solid var(--line);margin:36px 0 0;padding:23px 0 32px;font-size:18px;color:#b29781}
+    footer a,footer span {display:flex;align-items:center;gap:10px}
+    footer a:hover {color:var(--orange)}
+    @media(max-width:960px) {
+      #directory {grid-template-columns:repeat(2,minmax(0,1fr))}
+      body {width:92%}
+      .banner p {max-width:57%}
+    }
+    @media(max-width:690px) {
+      header {padding:17px 0}
+      .brand {gap:7px;font-size:20px}
+      .brand .sprite {width:28px;height:28px}
+      .controls {gap:8px}
+      #random {padding:0 10px;font-size:17px;gap:7px}
+      .banner {height:275px;justify-content:flex-start;padding:32px 5% 0}
+      h1 {width:92%}
+      .banner p {margin-top:16px;max-width:85%;font-size:18px}
+      .row {margin:24px 0 14px}
+      .box {padding:18px}
+      .box h3 {font-size:24px;margin:12px 0 5px}
+      .box p {font-size:18px}
+      .arrow {top:19px;right:18px}
+      .list .box {display:grid;grid-template-columns:34px 1fr;gap:4px 14px;padding:16px 42px 16px 16px}
+      .list .sprite {grid-row:span 2}
+      .list h3 {margin:0}
+      footer {font-size:16px}
+    }
+    @media(max-width:540px) {
+      #directory {grid-template-columns:minmax(0,1fr);gap:14px}
+      .sprite {width:36px;height:36px}
+      h1 {width:100%}
+      .banner p {max-width:100%;text-wrap:balance}
+      .banner {height:255px}
+      .box {padding:20px}
+      #random span {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+    }
+    @media(prefers-reduced-motion:reduce) {
+      * {animation:none!important;transition:none!important}
+    }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <a class="brand" href="#top">daderpgame.org</a>
+    <div class="controls">
+      <button id="sound" aria-pressed="false" aria-label="Sound effects" title="Turn on sound effects">
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M1 7h4V5h2V3h3v14H7v-2H5v-2H1z"/>
+          <path class="mute" d="M13 7h2v2h2V7h2v2h-2v2h2v2h-2v-2h-2v2h-2v-2h2V9h-2z"/>
+          <path class="wave" d="M12 7h2v6h-2zM15 4h2v2h-2zM17 6h2v8h-2zM15 14h2v2h-2z"/>
+        </svg>
+      </button>
+      <button id="random" title="Open a random page">
+        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+          <path fill-rule="evenodd" d="M2 0h14v2h2v14h-2v2H2v-2H0V2h2zM3 3v3h3V3zm9 0v3h3V3zM8 8v2h2V8zm-5 4v3h3v-3zm9 0v3h3v-3z"/>
+        </svg>
+        <span>Random page</span>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="banner" aria-label="Welcome">
+      <canvas aria-hidden="true"></canvas>
+      <h1 aria-label="daderpgame.org"></h1>
+      <p>Games, tools, and other stuff I make.<span class="cursor" aria-hidden="true"></span></p>
+    </section>
+    <div class="row">
+      <h2>
+        <svg width="24" height="20" viewBox="0 0 24 20" aria-hidden="true"><path fill-rule="evenodd" d="M0 0h10v2h2v2h12v16H0zM2 2v5h20V6H10V4H8V2zm0 7v9h20V9z"/></svg>
+        Directory <span id="count"></span>
+      </h2>
+      <div class="view" role="group" aria-label="Directory layout">
+        <button title="Grid view" aria-label="Grid view" aria-pressed="true"><svg width="16" height="16" aria-hidden="true"><path d="M0 0h7v7H0zM9 0h7v7H9zM0 9h7v7H0zM9 9h7v7H9z"/></svg></button>
+        <button title="List view" aria-label="List view" aria-pressed="false"><svg width="18" height="16" aria-hidden="true"><path d="M0 0h3v3H0zM5 0h13v3H5zM0 6h3v3H0zM5 6h13v3H5zM0 12h3v3H0zM5 12h13v3H5z"/></svg></button>
+      </div>
+    </div>
+    <nav id="directory" aria-label="Directory"></nav>
+  </main>
+  <footer>
+    <span>&copy; 2026 daderpgame.org</span>
+    <a href="#top">Back to top <svg width="12" height="14" aria-hidden="true"><path d="M5 0h2v2h2v2H7v10H5V4H3V2h2zM1 4h2v2H1zM9 4h2v2H9z"/></svg></a>
+  </footer>
+  <script>
+    const icons = {
+      cat: '<path d="M2 2h2v2h2v2h8V4h2V2h2v6h1v7h-2v2h-3v1H6v-1H3v-2H1V8h1z"/><path fill="#24150f" d="M5 9h2v4H5zm8 0h2v4h-2zm-4 4h2v2H9z"/><path fill="#ffd098" d="M4 6h2v2H4zm10 0h2v2h-2z"/>',
+      gamepad: '<path fill-rule="evenodd" d="M4 4h4v1h4V4h4v1h2v3h1v4h1v5h-1v1h-4v-2h-2v-2H7v2H5v2H1v-1H0v-5h1V8h1V5h2zM5 7v2H3v2h2v2h2v-2h2V9H7V7zm10 0v2h2V7zm-3 3v2h2v-2z"/><path fill="#ffcc85" d="M4 4h4v1H4zm8 0h4v1h-4z"/>',
+      tools: '<path d="M1 2h3v1h1v2l5 5-1 1-5-5H2V5H1zM11 13l2-2h2v2h2v2h2v3h-1v1h-3v-2h-2v-2h-2z"/><path fill-rule="evenodd" d="M16 1h-4v1h-2v2H9v4l-8 8v3h4l8-8h3v-1h2V8h1V4l-4 4h-2V5zM3 16v1h1v-1z"/>',
+      flask: '<path fill-rule="evenodd" d="M6 1h8v2h-1v6h1v2h2v2h1v2h1v4H2v-4h1v-2h1v-2h2V9h1V3H6zM9 3v7H8v2H6v1h8v-1h-2v-2h-1V3zM6 15v2h2v-2zm5-1v1h1v-1z"/><path fill="#ffc17d" d="M2 5h2v2H2zm13-1h2v2h-2zM4 1h1v1H4z"/>',
+      cube: '<path d="M9 1h2v1h2v1h2v1h2v1h2v10h-2v1h-2v1h-2v1h-2v1H9v-1H7v-1H5v-1H3v-1H1V5h2V4h2V3h2V2h2z"/><path fill="#ffd08e" d="M9 1h2v1h2v1h2v1h2v1h2v1h-2v1h-2v1h-2v1h-2v1H9V9H7V8H5V7H3V6H1V5h2V4h2V3h2V2h2z"/><path fill="#c75921" d="M11 10h2V9h2V8h2V7h2v8h-2v1h-2v1h-2v1h-2z"/><path fill="#432314" d="M9 9h2v10H9zM7 8h2v2H7zM5 7h2v2H5zM3 6h2v2H3zM1 5h2v2H1zm10 3h2v2h-2zm2-1h2v2h-2zm2-1h2v2h-2zm2-1h2v2h-2z"/>',
+      book: '<path fill-rule="evenodd" d="M4 1h14v15h-1v1h1v2H4v-1H2V3h2zM5 3v10h1V3zm4 2v2h6V5zm0 3v1h4V8zM4 15v2h11v-2z"/><path fill="#ffcb89" d="M4 15h11v2H4z"/>',
+      folder: '<path d="M1 4h7v2h11v2H1zm0 5h18v8H1z"/>'
+    }
+    const sprite = name => {
+      const svg = document.createElementNS("http://www.w3.org/2000/svg","svg")
+      svg.setAttribute("viewBox","0 0 20 20")
+      svg.setAttribute("aria-hidden","true")
+      svg.setAttribute("class","sprite")
+      svg.setAttribute("shape-rendering","crispEdges")
+      svg.innerHTML = Object.hasOwn(icons,name) ? icons[name] : icons.folder
+      return svg
+    }
+    document.querySelector(".brand").prepend(sprite("cat"))
+    const favicon = document.createElement("link")
+    favicon.rel = "icon"
+    const face = sprite("cat")
+    face.setAttribute("color","#ff8c3c")
+    favicon.href = "data:image/svg+xml," + encodeURIComponent(new XMLSerializer().serializeToString(face))
+    document.head.append(favicon)
+
+    const directory = document.querySelector("#directory")
+    document.querySelector("#count").textContent = "[" + String(boxes.length).padStart(2,"0") + "]"
+    for (const {title,description,path,icon} of boxes) {
+      const box = document.createElement("a")
+      box.className = "box"
+      box.href = location.protocol === "file:" && /^\/(?!\/)/.test(path)
+        ? "." + path + (path.endsWith("/") ? "index.html" : "")
+        : path
+      box.innerHTML = '<svg class="arrow" width="16" height="16" viewBox="0 0 8 8" aria-hidden="true"><path d="M1 0h7v7H7V2H6V1H1zM5 2h1v1H5zM4 3h1v1H4zM3 4h1v1H3zM2 5h1v1H2zM1 6h1v1H1zM0 7h1v1H0z"/></svg>'
+      const label = document.createElement("h3")
+      label.textContent = title
+      const text = document.createElement("p")
+      text.textContent = description
+      box.append(sprite(icon),label,text)
+      directory.append(box)
+    }
+    const random = document.querySelector("#random")
+    if (!boxes.length) random.remove()
+    random.onclick = () => directory.children[Math.floor(Math.random()*boxes.length)].click()
+
+    const views = document.querySelectorAll(".view button")
+    function layout(list) {
+      directory.classList.toggle("list",list)
+      views.forEach((button,i) => button.setAttribute("aria-pressed",String(list === (i === 1))))
+    }
+    try { layout(localStorage.getItem("daderp-layout") === "list") } catch {}
+    views.forEach((button,i) => button.onclick = () => {
+      layout(i === 1)
+      try { localStorage.setItem("daderp-layout",i === 1 ? "list" : "grid") } catch {}
+    })
+
+    const sound = document.querySelector("#sound")
+    let audio
+    function clickSound() {
+      if (!audio || sound.getAttribute("aria-pressed") !== "true") return
+      const tone = audio.createOscillator()
+      const gain = audio.createGain()
+      const now = audio.currentTime
+      tone.type = "square"
+      tone.frequency.setValueAtTime(720,now)
+      tone.frequency.exponentialRampToValueAtTime(310,now+.045)
+      gain.gain.setValueAtTime(.033,now)
+      gain.gain.exponentialRampToValueAtTime(.001,now+.055)
+      tone.connect(gain).connect(audio.destination)
+      tone.start()
+      tone.stop(now+.06)
+    }
+    sound.onclick = () => {
+      audio ??= new AudioContext()
+      audio.resume()
+      const enabled = sound.getAttribute("aria-pressed") === "false"
+      sound.setAttribute("aria-pressed",String(enabled))
+      sound.title = enabled ? "Turn off sound effects" : "Turn on sound effects"
+    }
+    document.addEventListener("click",e => {
+      if (e.target.closest("a,button")) clickSound()
+    })
+    directory.addEventListener("pointerover",e => {
+      const target = e.target.closest("a")
+      if (target && !target.contains(e.relatedTarget) && e.pointerType === "mouse") clickSound()
+    })
+
+    const glyphs = {
+      d:[3,3,3,63,127,99,99,99,127,63],
+      a:[0,0,0,62,63,3,63,99,127,63],
+      e:[0,0,0,62,127,99,127,96,127,62],
+      r:[0,0,0,55,63,56,48,48,48,48],
+      p:[0,0,0,126,127,99,99,99,127,126,96,96],
+      g:[0,0,0,63,127,99,99,99,127,63,3,62],
+      m:[0,0,0,1014,1023,819,819,819,819,819],
+      ".":[0,0,0,0,0,0,0,0,3,3],
+      o:[0,0,0,62,127,99,99,99,127,62]
+    }
+    let column = 0, logo = ""
+    for (const char of "daderpgame.org") {
+      const rows = glyphs[char]
+      const width = Math.max(...rows).toString(2).length
+      let path = ""
+      rows.forEach((row,y) => {
+        for (let x=0;x<width;x++) if (row & (1 << (width-1-x))) path += `M${column+x} ${y}h1v1h-1z`
+      })
+      logo += `<path fill="${column >= 82 ? "#ffe2bc" : "url(#amber)"}" d="${path}"/>`
+      column += width + 1
+    }
+    document.querySelector("h1").innerHTML = `<svg aria-hidden="true" viewBox="0 0 ${column-1} 12" shape-rendering="crispEdges"><defs><linearGradient id="amber" x2="0" y2="1"><stop stop-color="#ffb054"/><stop offset="1" stop-color="#ff7829"/></linearGradient></defs>${logo}</svg>`
+    function landscape() {
+      const canvas = document.querySelector("canvas")
+      const ctx = canvas.getContext("2d")
+      const small = matchMedia("(max-width:690px)").matches
+      const w = canvas.width = Math.round(canvas.clientWidth / (small ? 2 : 2.5))
+      const h = canvas.height = Math.round(canvas.clientHeight / (small ? 2 : 2.5))
+      const sx = Math.floor(w * (small ? .64 : .785))
+      const sy = Math.floor(h * (small ? .67 : .47))
+      const r = Math.floor(h * (small ? .128 : .19))
+      const horizon = Math.floor(h * (small ? .83 : .79))
+      let seed = 156
+      function rand() {
+        seed = (seed * 16807) % 2147483647
+        return seed / 2147483647
+      }
+      function rect(x,y,a,b,color) {
+        ctx.fillStyle = color
+        ctx.fillRect(Math.floor(x),Math.floor(y),Math.round(a),Math.round(b))
+      }
+      const glow = ctx.createRadialGradient(sx,sy,0,sx,sy,small?h*.52:h*1.37)
+      ;["#ffa23f","#ed6624","#9a3920","#512017","#301814","#211512","#1b1310"].forEach((c,i)=>glow.addColorStop(i/6,c))
+      rect(0,0,w,h,glow)
+      for (let i=0;i<w*.48;i++) {
+        const x = rand()*w, y = rand()*h*.64
+        if ((Math.abs(sx-x)<r*1.3 && Math.abs(sy-y)<r*1.3) || (x<w*.64 && y>h*.26 && !small)) continue
+        rect(x,y,1,1,rand()>.64?"#ffbc70":"#ac542c")
+        if (rand()>.948) {
+          rect(x-1,y,3,1,"#ffa353")
+          rect(x,y-1,1,3,"#ffa353")
+          rect(x,y,1,1,"#ffe3a4")
+        }
+      }
+      for (let i=0;i<28;i++) {
+        const x = sx + (rand()-.5)*h*2, y = sy + (rand()-.53)*r*3.8
+        const len = 4 + rand()*26
+        for (let n=0;n<6;n++) rect(x+n*3,y-rand()*3,len*rand(),1+rand()*2,"#f870252e")
+      }
+      for (let y=-r;y<=r;y++) {
+        const dx = Math.round(Math.sqrt(r*r-y*y))
+        if (y===Math.floor(r*.34) || y===Math.floor(r*.62) || y===Math.floor(r*.8)) continue
+        rect(sx-dx,sy+y,2*dx+1,1,y<0?"#ffe5a0":y<r*.3 ? "#ffd16a":"#ffad44")
+      }
+      for (let i=0;i<13;i++) {
+        const dir = rand()>.5?1:-1
+        rect(sx+dir*(r+rand()*r*2)-9,sy+r*(rand()*1.4-.46),6+rand()*18,1,"#ff9c4588")
+      }
+      for (const [dx,dy] of [[-1.9,-.96],[-1.6,-1.16],[-1.25,-.88],[1.24,-1.34]]) {
+        const x=sx+dx*r,y=sy+dy*r
+        rect(x-2,y,2,1,"#4a2114")
+        rect(x,y+1,1,1,"#4a2114")
+        rect(x+1,y,2,1,"#4a2114")
+      }
+      function pine(x,y,size,c) {
+        rect(x,y-size,1,size+1,c)
+        for (let n=2;n<size*.88;n++) {
+          const spread = Math.floor(n*.29*(.65+.35*((n%5)/4)))
+          rect(x-spread,y-size+n,spread*2+1,1,c)
+          if (rand()>.65) rect(x-spread-1,y-size+n+1,1,1,c)
+        }
+      }
+      function ridge(points,color,trees) {
+        let noise=0
+        for (let x=0;x<w;x++) {
+          const pos=(x-sx)/h
+          let i=1
+          while (points[i][0]<pos) i++
+          const [ax,ay]=points[i-1], [bx,by]=points[i]
+          noise = .84*noise + (rand()-.5)*1.55
+          const y = Math.floor(horizon-h*(ay+(by-ay)*(pos-ax)/(bx-ax))*(small ? .6:1)+noise)
+          rect(x,y,1,h-y,color)
+          if (trees && rand()>.48) pine(x,y+1,2+rand()*trees,color)
+          if (!trees && rand()>.56 && pos<0) rect(x,y,1,1,"#ff913545")
+        }
+      }
+      ridge([[-10,.18],[-1.6,.08],[-.64,.26],[-.5,.17],[-.35,.27],[-.14,.12],[.08,.18],[.15,.15],[.48,.37],[.73,.22],[10,.1]],"#a63e20",0)
+      ridge([[-10,.08],[-1.3,.05],[-.86,.12],[-.59,.22],[-.46,.14],[-.35,.16],[-.12,.065],[0,.1],[.16,.07],[.38,.24],[.5,.18],[.8,.37],[10,.1]],"#702818",0)
+      ridge([[-10,.09],[-1,.025],[-.5,.09],[-.21,.02],[.06,.012],[.34,.08],[.6,.25],[10,.09]],"#461c14",4)
+      for (let y=horizon;y<h;y++) {
+        rect(0,y,w,1,y<horizon+3?"#bd4821":"#79301b")
+        for (let n=0;n<w/8;n++) rect(rand()*w,y,rand()*12,1,rand()>.45?"#572219":"#9b3719")
+        for (let n=0;n<5;n++) rect(sx+(rand()-.5)*r*2-3,y,rand()*r*.7,1,rand()>.5?"#ff973b":"#db5826")
+      }
+      const ink = "#190f0d"
+      for (let x=0;x<w;x++) {
+        const t=(x-sx)/h
+        if (t<-.065) {
+          const y=horizon+3+Math.floor(Math.max(-3,(t+.12)*14)+Math.max(0,t+.35)*78+Math.sin(x*.15)*1.5)
+          rect(x,y,1,h-y,"#291411")
+          if (rand()>.52) pine(x,y+1,rand()*Math.min(7,-t*13),"#291411")
+        }
+        if (t>.07) {
+          const y=Math.floor(horizon+12-Math.min((t-.07)*115,24)-Math.max(0,t-.44)*35+Math.sin(x*.3)*1.2)
+          rect(x,y,1,h-y,ink)
+          if (rand()>.5 && (t>.48 || t<.26)) pine(x,y+2,2+rand()*Math.max(5,(t-.35)*74),ink)
+        }
+      }
+      const tx=Math.min(w-19,sx+Math.round(h*.354)),ty=horizon-12
+      for (let y=0;y<22;y++) {
+        const dx=4+Math.floor(y/7)
+        rect(tx-dx,ty-19+y,2,1,ink)
+        rect(tx+dx-1,ty-19+y,2,1,ink)
+        const a = Math.floor(y%9)-4
+        rect(tx+a,ty-19+y,1,1,ink)
+        rect(tx-a,ty-19+y,1,1,ink)
+      }
+      rect(tx-9,ty-21,19,2,ink)
+      rect(tx-7,ty-28,15,8,ink)
+      for (let i=0;i<4;i++) rect(tx-6+i*3,ty-26,2,4,i<3?"#ffb348":"#a6481d")
+      for (let i=0;i<5;i++) rect(tx-9+i*2,ty-28-i,19-i*4,1,ink)
+      rect(tx+4,ty-39,1,11,ink)
+      rect(tx+4,ty-40,1,1,"#ffca64")
+      rect(tx-4,ty-34,1,6,ink)
+      rect(tx-6,ty-33,5,1,ink)
+      for (let x=0;x<w;x++) {
+        const y=h-3-Math.floor(Math.abs(x/w-.68)*9+Math.sin(x*.09)*2+rand()*2)
+        rect(x,y,1,16,ink)
+        if (rand()>.8 && x/w<.57) pine(x,y+2,rand()*(x/w<.12?25:9),ink)
+      }
+      for (const [x,size] of [[.98,.62],[.937,.43],[.91,.31],[.995,.47],[.016,.4],[.042,.23],[.07,.17]]) pine(Math.floor(w*x),h-1,h*size,"#130e0c")
+      const shade=ctx.createLinearGradient(0,0,small?0:w,small?h:0)
+      shade.addColorStop(0,"#1c130f44")
+      shade.addColorStop(small ? .36 : .48,"#1c130fb0")
+      shade.addColorStop(small ? .58 : .72,"#1c130f00")
+      rect(0,0,w,h,shade)
+    }
+    landscape()
+    new ResizeObserver(landscape).observe(document.querySelector(".banner"))
+  </script>
+</body>
+</html>
